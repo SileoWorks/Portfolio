@@ -26,7 +26,9 @@ import cdg_3 from '../assets/cdg_3.webp';
 import cdg_4 from '../assets/cdg_4.webp';
 import purple_1 from '../assets/purple_1.webp';
 import purple_2 from '../assets/purple_2.webp';
-
+import costume_chapka_1 from '../assets/costume_chapka_1.png';
+import costume_chapka_2 from '../assets/costume_chapka_2.png';
+import costume_chapka_3 from '../assets/costume_chapka_3.png';
 
 
 
@@ -43,7 +45,9 @@ const projects = [
 
 
 
-
+    { id: 24, category: 'ÉDITORIAL MODE', title: 'costume_chapka_1', image: costume_chapka_1 },
+    { id: 25, category: 'ÉDITORIAL MODE', title: 'costume_chapka_2', image: costume_chapka_2 },
+    { id: 26, category: 'ÉDITORIAL MODE', title: 'costume_chapka_3', image: costume_chapka_3 },
     { id: 1, category: 'ÉDITORIAL MODE', title: 'teyssah_1', image: teyssah_face },
     { id: 5, category: 'ÉDITORIAL MODE', title: 'teyssah_2', image: teyssah_2 },
     { id: 13, category: 'ÉDITORIAL MODE', title: 'teyssah_3', image: teyssah_3 },
@@ -52,6 +56,7 @@ const projects = [
     { id: 4, category: 'ÉDITORIAL MODE', title: 'def_2', image: entreprise_2 },
     { id: 22, category: 'ÉDITORIAL MODE', title: 'purple_1', image: purple_1 },
     { id: 23, category: 'ÉDITORIAL MODE', title: 'purple_2', image: purple_2 },
+
 
 
 
