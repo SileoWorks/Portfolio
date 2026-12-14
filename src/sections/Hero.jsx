@@ -18,11 +18,11 @@ export default function Hero() {
             <div className="hero__content">
                 <p className="badge">
                     <span className="badge__dot" aria-hidden="true" />
-                    {profile.agency ? `Représenté par ${profile.agency}` : 'Sans agence · Ouvert à la représentation'}
+                    {profile.agency ? `Représenté par ${profile.agency}` : 'Sans agence · Ouvert aux opportunités'}
                 </p>
                 <h1 className="hero__title">{profile.name}</h1>
                 <p className="hero__lead">
-                    Mannequin homme basé à {profile.city}. Éditorial, commercial, haute couture.
+                    Mannequin homme basé à {profile.city}.
                 </p>
 
                 <dl className="hero__stats">

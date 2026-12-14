@@ -64,19 +64,17 @@ export const categories = [
             [entreprise_2, 1600, 1066],
             [teyssah_3, 1202, 1600],
             [costume_chapka_2, 1179, 1768],
-            [purple_2, 1600, 1200],
             [teyssah_4, 1202, 1600],
             [costume_chapka_1, 1179, 1768],
             [entreprise_1, 1600, 1066],
             [teyssah_2, 1202, 1600],
-            [purple_1, 1560, 1040],
         ]),
     },
     {
-        id: 'contemporain',
-        label: 'Mode contemporaine',
+        id: 'Streetwear',
+        label: 'Streetwear',
         type: 'photos',
-        photos: series('Mode contemporaine', [
+        photos: series('Streetwear', [
             [full_black_2, 1066, 1600],
             [cdg_1, 1200, 1600],
             [orange_3, 1200, 1600],
