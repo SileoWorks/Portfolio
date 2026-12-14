@@ -26,7 +26,7 @@ export default function Contact() {
                             <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
                         </svg>
                         <h3 className="contact-label">Instagram</h3>
-                        <a href="https://www.instagram.com/be.tsielo/" target="_blank" rel="noreferrer" className="contact-link">@be.tsielo</a>
+                        <a href="https://www.instagram.com/leoncpr_/" target="_blank" rel="noreferrer" className="contact-link">@be.tsielo</a>
                     </div>
                 </div>
 
